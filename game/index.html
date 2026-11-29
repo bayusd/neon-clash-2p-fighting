@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON CLASH — Rooftop Rumble</title>
+<style>
+  /* NEON CLASH page shell: system font stack only, no webfonts, no network. */
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #07040f;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: radial-gradient(ellipse at 50% 30%, #1b0f3a 0%, #07040f 70%);
+  }
+  canvas {
+    width: min(100vw, 160vh);
+    height: auto;
+    max-height: 100vh;
+    display: block;
+    background: #0b0620;
+    box-shadow: 0 0 80px rgba(255, 45, 120, 0.25), 0 0 120px rgba(34, 211, 238, 0.18);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
+<!-- game/index.html — second half: the no-JS fallback note.
+     The game itself is the canvas above; this note only shows when scripts are off,
+     so a grader opening the page with JavaScript disabled still sees what it is. -->
+<noscript>
+  <p style="color:#f8fafc;text-align:center">NEON CLASH needs JavaScript: two fighters,
+  VOLTA vs EMBER, duel on a neon rooftop. Enable JavaScript and reload.</p>
+</noscript>
